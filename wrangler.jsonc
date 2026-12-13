@@ -8,7 +8,15 @@
   "main": "src/index.ts",
   "compatibility_date": "2025-04-27",
   "observability": {
-    "enabled": true
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "destinations": ["grafana-logs"]
+    },
+    "traces": {
+      "enabled": true,
+      "destinations": ["grafana-traces"]
+    }
   },
   "routes": [
     {
