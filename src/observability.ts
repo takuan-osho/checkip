@@ -4,7 +4,7 @@
 // field names where they exist (event.name, severity_text, http.route).
 // Traces: platform auto-instrumentation plus custom spans via
 // ctx.tracing. Export is OTLP through the account-level destination in
-// wrangler.jsonc, so the backend can be swapped by changing the
+// cloudflare.config.ts, so the backend can be swapped by changing the
 // destination slug there; no code change is needed to leave Grafana.
 
 export interface SpanLike {
