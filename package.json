@@ -7,7 +7,7 @@
     "build": "cf build"
   },
   "dependencies": {
-    "hono": "^4.9.2"
+    "hono": "^5.0.3"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.1.0",
