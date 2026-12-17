@@ -2,7 +2,7 @@ import { Hono, Context } from "hono";
 
 import { logEvent, withSpan } from "./observability";
 
-const app = new Hono<{ Bindings: CloudflareBindings }>();
+const app = new Hono<{ Bindings: Env }>();
 
 /**
  * IPアドレスを受け取り、プレーンテキストのレスポンスを返す共通関数
