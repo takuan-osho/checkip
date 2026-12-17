@@ -1,0 +1,9 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Wait 1 day after a release before proposing it (version updates only).
+    cooldown:
+      default-days: 1
